@@ -1,0 +1,49 @@
+{
+  "name": "urgesta/craft-default-text",
+  "description": "A plain text field for Craft CMS 5 that falls back to a default the author sets, with Twig in the default.",
+  "type": "craft-plugin",
+  "keywords": [
+    "craft",
+    "craftcms",
+    "plugin",
+    "fields",
+    "plain text",
+    "default value",
+    "prefill"
+  ],
+  "license": "proprietary",
+  "authors": [
+    {
+      "name": "Urgesta AS"
+    }
+  ],
+  "require": {
+    "php": ">=8.2",
+    "craftcms/cms": "^5.0.0"
+  },
+  "require-dev": {
+    "phpunit/phpunit": "^10.5 || ^11.0"
+  },
+  "autoload": {
+    "psr-4": {
+      "urgesta\\defaulttext\\": "src/"
+    }
+  },
+  "autoload-dev": {
+    "psr-4": {
+      "urgesta\\defaulttext\\tests\\": "tests/"
+    }
+  },
+  "extra": {
+    "handle": "urgesta-default-text",
+    "name": "Prefilled Text",
+    "developer": "Urgesta AS",
+    "documentationUrl": "https://github.com/norwaychris1/craft-default-text/blob/main/README.md",
+    "class": "urgesta\\defaulttext\\Plugin",
+    "changelogUrl": "https://raw.githubusercontent.com/norwaychris1/craft-default-text/main/CHANGELOG.md"
+  },
+  "support": {
+    "issues": "https://github.com/norwaychris1/craft-default-text/issues",
+    "docs": "https://github.com/norwaychris1/craft-default-text/blob/main/README.md"
+  }
+}
